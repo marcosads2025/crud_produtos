@@ -1,4 +1,4 @@
-# 🛒 CRUD de Produtos - Spring Boot
+# 🛒 CRUD de Produtos - 
 
 ## 📌 Sobre o projeto
 Este é um projeto backend em desenvolvimento com o objetivo de praticar e consolidar conhecimentos em desenvolvimento Java com Spring Boot.
