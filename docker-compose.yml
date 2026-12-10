@@ -1,0 +1,12 @@
+# Apenas a aplicação: o banco é o PostgreSQL gerenciado do Supabase,
+# configurado por variáveis de ambiente. Não há Postgres local aqui.
+services:
+  app:
+    build: .
+    container_name: appproduto
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db.qdylgpswdjysgihkauki.supabase.co:5432/postgres
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: ${SUPABASE_DB_PASSWORD:?Defina a variavel SUPABASE_DB_PASSWORD com a senha do banco Supabase}
+    ports:
+      - "8080:8080"
